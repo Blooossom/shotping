@@ -1,6 +1,6 @@
 import { ReactElement, useState } from "react";
 import { css } from "@emotion/css";
-import { SignUp } from "../types/user.type.ts";
+import type { SignUp } from "../types/user.type.ts";
 import { useForm } from "react-hook-form";
 import useSignUpMutation from "../libs/query/useSignUpMutation.ts";
 import { useToastStore } from "../store/ToastStore.ts";

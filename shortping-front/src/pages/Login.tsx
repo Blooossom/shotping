@@ -2,7 +2,7 @@ import { ReactElement, useState } from "react";
 import { css } from "@emotion/css";
 import { useForm } from "react-hook-form";
 import useLoginMutation from "../libs/query/useLoginMutation.ts";
-import { Login } from "../types/user.type.ts";
+import type { Login } from "../types/user.type.ts";
 import SignUp from "./SignUp.tsx";
 
 const Frame = css`
